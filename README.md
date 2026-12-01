@@ -6,7 +6,9 @@
 
 ### Professional Biography
 
-I am a recent MSc Graduate of Local Economic Development at the London School of Economics (LSE). My dissertation evaluated the effects of the nickel export ban in Indonesia that began in 2014, utilising R, GIS, and remote-sensing data. This portfolio highlights some of the passion projects and research questions that interest me. I employ economic theories combined with geographical data science to demonstrate economic geographical realities and analyse policy.
+My recent academic pursuit of an MSc, specialising in Local Economic Development at the London School of Economics (LSE), piqued my interest in spatial economics and its applications for economic development. Understanding regional and urban scales can immensely increase the accuracy of economic data and enable improved policy provision, delivery and results. My dissertation evaluated the effects of the 2014 Indonesian nickel export ban on regional economies, utilising R, GIS, and remote-sensing data for the methodology. I recieved a distinction grade for this research.
+
+This portfolio highlights some of the passion projects and research questions that interest me. I employ economic theories combined with geographical data science to demonstrate economic geographical realities, analyse policy and produce quantitative research.
 
 [**Contact Email**](indraliauwprior@gmail.com) \| [**LinkedIn**](www.linkedin.com/in/indra-liauw-prior-1a2b3c) \| [**Spatial Economic Portfolio**](indraliauwprior.github.io)
 
@@ -37,7 +39,7 @@ Regression analysis used distance from industrial sites to determine effects on 
 - **Outcomes** Results indicate that with each doubling distance from a smelting site there was a 67% lower chance of luminosity and 11% less probability of built development. The staggered difference in difference results further demonstrate the direct relation between new smelters and an increase in nightlight output.
 This work was graded as distinction as part of my MSc in Local Economic Development at the London School of Economics
 
-- **Deliverables** [Interactive Dashboard](LINK) / [Executive Briefing Paper (PDF)](LINK)
+- **Project Links** [Summary Page](https://indraliauwprior.github.io/Nickel-Mining-in-Indonesia/)
 
 #### 📑 Has the Sydney new Metro M1 improved accessiblity or just caused house prices to increase?
 
@@ -50,7 +52,7 @@ This work was graded as distinction as part of my MSc in Local Economic Developm
 
 ### Methodological Framework & Guardrails
 
-To ensure econometric integrity when deploying advanced spatial analytics, my models adhere to a strict data-auditing pipeline:
+To ensure result validity when deploying advanced spatial analytics, my models adhere to a strict data-auditing pipeline:
 
 1.  **Geometric Validation:** Continuous auditing of Coordinate Reference Systems (CRS) to guarantee zero spatial distance distortions during distance calculations.
 2.  **Boundary Condition Controls:** Custom configuration of spatial weight matrices tailored specifically to regional topographical and regulatory boundaries.
@@ -58,4 +60,7 @@ To ensure econometric integrity when deploying advanced spatial analytics, my mo
 
 ------------------------------------------------------------------------
 
-*Document updated: October 2026. Data and methodologies audited for institutional compliance.*
+*Document updated: November 2026.*
+
+
+[def]: Link
