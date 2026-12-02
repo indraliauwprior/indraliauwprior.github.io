@@ -14,19 +14,9 @@ This portfolio highlights some of the passion projects and research questions th
 
 ------------------------------------------------------------------------
 
-### Core Areas of Interest
-
-- **Spatial Econometrics & Forecasting:** Empirical modeling of trade, labor, and demographic flows utilizing advanced gravity models and spatial autoregressive frameworks.
-
-- **Infrastructure & Network Analytics:** Origin-Destination (O/D) matrix calibration, transport network impedance assessments, and catchment optimization.
-
-- **Analytics Supervision & Audit:** Implementation of rigorous code-validation pipelines, geometric reference system data controls, and boundary condition auditing.
-
-------------------------------------------------------------------------
-
 ### Exisiting Portfolio Projects
 
-#### 📑 Nickel Mining In Indonesia
+#### 📑 Has Indonesia's nickel export ban led to economic development?
 
 - **Why Nickel?** The industry has become essential to Indonesia's economic development strategy as they have implemented export restrictions and fostered downstream industrial development.
 
@@ -43,24 +33,10 @@ This work was graded as distinction as part of my MSc in Local Economic Developm
 
 #### 📑 Has the Sydney new Metro M1 improved accessiblity or just caused house prices to increase?
 
-- **The Mandate:** Optimize site selection for a multi-million dollar retail development portfolio while minimizing internal market cannibalization.
-- **The Approach:** Designed a spatial interaction framework in Python (`PySAL`, `GeoPandas`) utilizing Huff’s Probability Surfaces to map competing catchments across localized demographics.
-- **The Outcome:** Isolated three optimal spatial coordinates, capturing an estimated **\$5.4M in latent market demand** while successfully keeping asset-to-asset cannibalization below a strict 2.5% threshold.
-- **Deliverables:** [Market Probability Model](LINK)
-
-------------------------------------------------------------------------
-
-### Methodological Framework & Guardrails
-
-To ensure result validity when deploying advanced spatial analytics, my models adhere to a strict data-auditing pipeline:
-
-1.  **Geometric Validation:** Continuous auditing of Coordinate Reference Systems (CRS) to guarantee zero spatial distance distortions during distance calculations.
-2.  **Boundary Condition Controls:** Custom configuration of spatial weight matrices tailored specifically to regional topographical and regulatory boundaries.
-3.  **Zero-Flow Processing:** Integration of Poisson Pseudo-Maximum Likelihood (PPML) estimators to accurately handle empty spatial interactions without biasing macro-level indicators.
+- **Deliverables:** [Coming soon]()
 
 ------------------------------------------------------------------------
 
 *Document updated: November 2026.*
 
 
-[def]: Link
