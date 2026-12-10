@@ -42,7 +42,7 @@ The Sydney Metro M1 brought rail to the outer north-west for the first time and 
 - **Methods:** Gravity accessibility model, distance-band difference-in-differences, event study and triple difference
 - **Tools:** Python (pandas, GeoPandas, r5py, pyfixest), QGIS
 
-[Part 1: Access to jobs →](https://indraliauwprior.github.io/Sydney_M1/README.md) · [Part 2: House prices →](https://indraliauwprior.github.io/Sydney_M1/m1_house_prices.md) · [Code](LINK)
+[Part 1: Access to jobs →](https://indraliauwprior.github.io/Sydney_M1/) · [Part 2: House prices →](https://indraliauwprior.github.io/Sydney_M1/m1_house_prices.html) · [Code](LINK)
 
 ## About
 
