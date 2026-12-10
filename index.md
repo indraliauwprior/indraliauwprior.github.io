@@ -7,9 +7,9 @@ title: Indra Liauw-Prior – Spatial Economist
 
 **Spatial Economist** · MSc Local Economic Development, London School of Economics
 
-I use satellite data, GIS and causal inference to measure how industrial and infrastructure policy shapes local economies. My focus is Southeast Asia and the Asia-Pacific, and I work in English and Bahasa Indonesia.
+I use various data sources, GIS and causal inference to measure how industrial and infrastructure policy shapes local economies. My focus is Southeast Asia and the Asia-Pacific, and I work in English and Bahasa Indonesia.
 
-[Email](mailto:indraliauwprior@gmail.com) · [LinkedIn](https://www.linkedin.com/in/indra-liauw-prior-1a2b3c) · [GitHub](https://github.com/indraliauwprior) · [CV (PDF)](CV.pdf)
+[Email](mailto:indraliauwprior@gmail.com) · [LinkedIn](https://www.linkedin.com/in/indra-liauw-prior-1a2b3c) · [GitHub](https://github.com/indraliauwprior) · [CV](CV.pdf)
 
 ---
 
@@ -31,14 +31,18 @@ Indonesia banned raw nickel ore exports to build a domestic processing industry.
 
 ---
 
-### Did Sydney's Metro improve access to jobs, or just raise house prices? *(in progress)*
+## Did Sydney's Metro raise house prices where it improved access to jobs?
 
-Sydney's driverless Metro line has added new stations across the north-west and into the city. This project asks who gains: residents through better access to jobs, or existing owners through rising property values.
+![Gain in access to jobs from the Sydney Metro M1, by SA2](https://indraliauwprior.github.io/Sydney_M1/m1_accessibility_gain.png)
 
-- **Planned approach:** [Edit to match your plan, e.g. travel-time accessibility from public transport timetable data, plus a difference-in-differences on house prices near new and existing stations.]
-- **Tools:** [e.g. R or Python, OpenStreetMap, NSW property sales data]
+The Sydney Metro M1 brought rail to the outer north-west for the first time and upgraded existing lines further in. I model how the line changed access to jobs across Greater Sydney, then test whether house prices responded, using 543,388 property sales from 2014 to 2025.
 
----
+- **Finding:** Houses within 2 km of stations that brought rail to an area for the first time rose about 7% after opening, relative to houses 5–10 km away. Near stations already on the rail network, there was no reliable effect.
+- **Mechanism:** Prices rose where the accessibility model showed the largest gains in access to jobs. Where the metro mainly replaced an existing train service, buyers had little new to pay for.
+- **Methods:** Gravity accessibility model, distance-band difference-in-differences, event study and triple difference
+- **Tools:** Python (pandas, GeoPandas, r5py, pyfixest), QGIS
+
+[Part 1: Access to jobs →](https://indraliauwprior.github.io/Sydney_M1) · [Part 2: House prices →](LINK) · [Code](LINK)
 
 ## About
 
