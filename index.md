@@ -31,7 +31,7 @@ Indonesia banned raw nickel ore exports to build a domestic processing industry.
 
 ---
 
-## Did Sydney's Metro raise house prices where it improved access to jobs?
+### Did Sydney's Metro raise house prices where it improved access to jobs?
 
 ![Gain in access to jobs from the Sydney Metro M1, by SA2](https://indraliauwprior.github.io/Sydney_M1/m1_accessibility_gain.png)
 
