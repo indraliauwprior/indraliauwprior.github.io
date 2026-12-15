@@ -9,7 +9,7 @@ title: Indra Liauw-Prior – Spatial Economist
 
 I use various data sources, GIS and causal inference to measure how industrial and infrastructure policy shapes local economies. My focus is Southeast Asia and the Asia-Pacific, and I work in English and Bahasa Indonesia.
 
-[Email](mailto:indraliauwprior@gmail.com) · [LinkedIn](https://www.linkedin.com/in/indra-liauw-prior-1a2b3c) · [GitHub](https://github.com/indraliauwprior) · [CV](CV.pdf)
+[Email](mailto:indraliauwprior@gmail.com) · [LinkedIn](https://www.linkedin.com/in/indra-liauw-prior-1a2b3c) · [GitHub](https://github.com/indraliauwprior) · [CV](/CV.pdf)
 
 ---
 
@@ -27,7 +27,7 @@ Indonesia banned raw nickel ore exports to build a domestic processing industry.
 - **Tools:** R, Google Earth Engine, ArcGIS
 - MSc dissertation, LSE (Distinction)
 
-[Read the project →](https://indraliauwprior.github.io/Nickel-Mining-in-Indonesia/) · [Code](LINK)
+[Read the project →](https://indraliauwprior.github.io/Nickel-Mining-in-Indonesia/) 
 
 ---
 
@@ -42,7 +42,7 @@ The Sydney Metro M1 brought rail to the outer north-west for the first time and 
 - **Methods:** Gravity accessibility model, distance-band difference-in-differences, event study and triple difference
 - **Tools:** Python (pandas, GeoPandas, r5py, pyfixest), QGIS
 
-[Part 1: Access to jobs →](https://indraliauwprior.github.io/Sydney_M1/) · [Part 2: House prices →](https://indraliauwprior.github.io/Sydney_M1/m1_house_prices.html) · [Code](LINK)
+[Part 1: Access to jobs →](https://indraliauwprior.github.io/Sydney_M1/) · [Part 2: House prices →](https://indraliauwprior.github.io/Sydney_M1/m1_house_prices.html) 
 
 ## About
 
